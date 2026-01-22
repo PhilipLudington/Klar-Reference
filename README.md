@@ -2,7 +2,7 @@
 
 Model-agnostic language reference for Klar. Complete syntax, ownership, error handling, and standard library documentation in a single file for easy AI consumption.
 
-**Version 0.4.1** - Aligned with Klar Phase 4 (Language Completion)
+**Version 0.1.0**
 
 ## Quick Start
 
@@ -53,6 +53,7 @@ Klar-Reference/
 
 | Project | Purpose |
 |---------|---------|
+| [Klar](https://github.com/PhilipLudington/Klar) | The Klar programming language |
 | [Klar-Toolkit](https://github.com/PhilipLudington/Klar-Toolkit) | Claude Code integration (rules, commands, workflows) |
 | [MCP-Klar](https://github.com/PhilipLudington/MCP-Klar) | Model Context Protocol server for Klar |
 
