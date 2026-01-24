@@ -1,7 +1,7 @@
 # Klar Language Reference
 
 > Complete reference for the Klar programming language.
-> Version 0.4.1 (Phase 4 - Language Completion)
+> Run `klar --version` for current compiler version.
 
 ---
 
@@ -241,6 +241,36 @@ fn double(x: i32) -> i32 {
     return x * 2      // Correct
     // x * 2          // ERROR: implicit return not allowed
 }
+```
+
+### Entry Point (main)
+
+```klar
+// Simple entry point
+fn main() -> i32 {
+    println("Hello, world!")
+    return 0
+}
+
+// Entry point with command-line arguments
+fn main(args: [String]) -> i32 {
+    // args[0] is the source file path
+    // args[1..] are user-provided arguments
+    let count: i32 = args.len()
+    println(count.to_string())
+    return 0
+}
+
+// void return type also allowed
+fn main() {
+    println("No return needed")
+}
+```
+
+**Running with arguments:**
+```bash
+klar run program.kl arg1 arg2        # args = [program.kl, arg1, arg2]
+klar run program.kl -- --flag        # -- passes flags as args
 ```
 
 ### Methods (impl blocks)
@@ -1110,4 +1140,4 @@ unsafe {
 
 ---
 
-*Klar Language Reference v0.4.1 - Phase 4 (Language Completion)*
+*Klar Language Reference — See `klar --version` for compiler version*
